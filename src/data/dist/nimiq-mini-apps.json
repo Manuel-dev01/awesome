@@ -145,6 +145,18 @@
       "slug": "pact"
     },
     {
+      "name": "Pigeon",
+      "url": "https://pigeon.heylogram.com",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/jakalijey-pigeon.svg",
+      "source": "https://github.com/jakalijey/pigeon",
+      "developer": "@jakalijey",
+      "featured": false,
+      "slug": "pigeon"
+    },
+    {
       "name": "PlayNimiq",
       "url": "https://playnimiq.com/",
       "type": "nimiq",
