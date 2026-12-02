@@ -24,6 +24,10 @@
 - [NimBooks](https://nimbooks.subimpact.net) ([Source](https://github.com/subimpact/nimbooks)) ([@subimpact](https://github.com/subimpact)): The books for your Nimiq wallet: balances, history, statements, payment requests, and signed proof-of-payment receipts.
 - [PACT](https://pact-nimiq.vercel.app) ([Source](https://github.com/khaleed0019/pact)) ([@khaleed0019](https://github.com/khaleed0019)): Turn a spoken deal into terms both sides sign with their Nimiq wallet, then track delivery and pay straight from the agreement.
 
+#### Creator tools
+
+- [Hive](https://hive.heylogram.com) ([Source](https://github.com/jakalijey/pigeon/tree/main/hive)) ([@jakalijey](https://github.com/jakalijey)): Every name registered on Pigeon gets a cell: publish your site or app, sign its settings with your wallet, see who visits and take NIM tips straight to your wallet.
+
 #### Education
 
 - [PROOF](https://proof.nimagent.online) ([Source](https://github.com/LegendaryTunzeverywhere/PROOF)) ([@LegendaryTunzeverywhere](https://github.com/LegendaryTunzeverywhere)): PROOF is a skill verification marketplace, built as a Nimiq mini app. Traditional platforms certify that you watched something. It verifies that you can do a skill and turns it into verifiable income.
@@ -37,6 +41,7 @@
 
 - [AbaPay](https://nim.abapays.com) ([Source](https://github.com/investorphem/AbaPay)) ([@investorphem](https://github.com/investorphem)): Pay bills with NIM: Nigerian airtime, data, electricity, cable TV, exam PINs and bank transfers, plus phone top-ups in 140+ countries.
 - [Pigeon](https://pigeon.heylogram.com) ([Source](https://github.com/jakalijey/pigeon)) ([@jakalijey](https://github.com/jakalijey)): Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.
+- [Ponte](https://tryponte.xyz) ([Source](https://github.com/mrnetwork0001/Ponte)) ([@mrnetwork0001](https://github.com/mrnetwork0001)): Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.
 - [Rewind](https://rewind-rho.vercel.app) ([Source](https://github.com/Harshyadav442277/rewind)) ([@Harshyadav442277](https://github.com/Harshyadav442277)): Refunds for NIM payments. The buyer signs a one-time request in Nimiq Pay, and the payment and refund are both verified on chain. Try it with a 0.01 NIM demo.
 
 ### EVM
