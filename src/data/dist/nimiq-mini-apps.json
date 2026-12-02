@@ -1,16 +1,16 @@
 {
   "nimiq": [
     {
-      "name": "Nimtris",
-      "url": "https://nimtris.com",
+      "name": "SwapSpace",
+      "url": "https://swapspace.nimpay.app/",
       "type": "nimiq",
-      "category": "Games",
-      "description": "Block puzzle game that rewards your high scores with NIM while playing",
-      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/eligioo-nimtris.svg",
-      "source": "https://github.com/eligioo/nimtris",
-      "developer": "@Eligioo",
+      "category": "Marketplaces",
+      "description": "Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-swapspace.svg",
+      "source": null,
+      "developer": "@nimiq",
       "featured": true,
-      "slug": "nimtris"
+      "slug": "swapspace"
     },
     {
       "name": "AbaPay",
@@ -47,6 +47,18 @@
       "developer": "@subimpact",
       "featured": false,
       "slug": "darkfall"
+    },
+    {
+      "name": "Hive",
+      "url": "https://hive.heylogram.com",
+      "type": "nimiq",
+      "category": "Creator tools",
+      "description": "Every name registered on Pigeon gets a cell: publish your site or app, sign its settings with your wallet, see who visits and take NIM tips straight to your wallet.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/jakalijey-hive.svg",
+      "source": "https://github.com/jakalijey/pigeon/tree/main/hive",
+      "developer": "@jakalijey",
+      "featured": false,
+      "slug": "hive"
     },
     {
       "name": "Knock",
@@ -102,7 +114,7 @@
       "type": "nimiq",
       "category": "Shopping & deals",
       "description": "Gift cards, eSIMs and mobile top-ups. Pay inside Nimiq Pay with NIM or USDT.",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/emrealt34-nimshop.svg",
       "source": "https://github.com/emrealt34/nimiqshop",
       "developer": "@emrealt34",
       "featured": false,
@@ -121,6 +133,18 @@
       "slug": "nimstamp"
     },
     {
+      "name": "Nimtris",
+      "url": "https://nimtris.com",
+      "type": "nimiq",
+      "category": "Games",
+      "description": "Block puzzle game that rewards your high scores with NIM while playing",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/eligioo-nimtris.svg",
+      "source": "https://github.com/eligioo/nimtris",
+      "developer": "@Eligioo",
+      "featured": false,
+      "slug": "nimtris"
+    },
+    {
       "name": "PACT",
       "url": "https://pact-nimiq.vercel.app",
       "type": "nimiq",
@@ -133,6 +157,18 @@
       "slug": "pact"
     },
     {
+      "name": "Pigeon",
+      "url": "https://pigeon.heylogram.com",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/jakalijey-pigeon.svg",
+      "source": "https://github.com/jakalijey/pigeon",
+      "developer": "@jakalijey",
+      "featured": false,
+      "slug": "pigeon"
+    },
+    {
       "name": "PlayNimiq",
       "url": "https://playnimiq.com/",
       "type": "nimiq",
@@ -143,6 +179,18 @@
       "developer": "@maestroi",
       "featured": false,
       "slug": "playnimiq"
+    },
+    {
+      "name": "Ponte",
+      "url": "https://tryponte.xyz",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/mrnetwork0001-ponte.svg",
+      "source": "https://github.com/mrnetwork0001/Ponte",
+      "developer": "@mrnetwork0001",
+      "featured": false,
+      "slug": "ponte"
     },
     {
       "name": "PROOF",
